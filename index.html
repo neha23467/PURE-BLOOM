@@ -1,0 +1,368 @@
+PURE-BLOOM
+Let your skin bloom naturally
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pure Bloom | Natural Skincare</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --primary:#9bcf9b;
+    --secondary:#f7f4ee;
+    --dark:#2c2c2c;
+    --light:#ffffff;
+    --accent:#5a8f5a;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#fff;
+    color:var(--dark);
+    line-height:1.6;
+}
+
+/* NAVBAR */
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    background:rgba(255,255,255,0.95);
+    backdrop-filter:blur(10px);
+    box-shadow:0 2px 15px rgba(0,0,0,.05);
+}
+
+.navbar{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:var(--accent);
+}
+
+.logo span{
+    color:#f0b87b;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:var(--dark);
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:var(--accent);
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    background:linear-gradient(
+    rgba(255,255,255,.6),
+    rgba(255,255,255,.6)),
+    url("https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero-content{
+    max-width:800px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    margin-bottom:30px;
+    color:#444;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:var(--accent);
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#437443;
+    transform:translateY(-3px);
+}
+
+/* SECTIONS */
+
+section{
+    padding:90px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-size:2.5rem;
+    color:var(--accent);
+}
+
+/* ABOUT */
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:20px;
+}
+
+.about-text h3{
+    margin-bottom:20px;
+    font-size:2rem;
+}
+
+.about-text p{
+    margin-bottom:15px;
+}
+
+/* PRODUCTS */
+
+.products-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.product-card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-8px);
+}
+
+.product-card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.product-info{
+    padding:25px;
+}
+
+.product-info h4{
+    margin-bottom:10px;
+}
+
+.product-info p{
+    color:#666;
+}
+
+.price{
+    color:var(--accent);
+    font-weight:700;
+    margin-top:15px;
+    font-size:1.2rem;
+}
+
+/* BENEFITS */
+
+.benefits{
+    background:var(--secondary);
+}
+
+.benefit-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.benefit{
+    background:white;
+    border-radius:15px;
+    padding:25px;
+    text-align:center;
+}
+
+.benefit h4{
+    margin:15px 0;
+    color:var(--accent);
+}
+
+/* TESTIMONIALS */
+
+.testimonial-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.testimonial{
+    background:#fff;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,.05);
+}
+
+.testimonial strong{
+    display:block;
+    margin-top:15px;
+    color:var(--accent);
+}
+
+/* NEWSLETTER */
+
+.newsletter{
+    background:var(--accent);
+    color:white;
+    text-align:center;
+    border-radius:20px;
+}
+
+.newsletter form{
+    margin-top:25px;
+}
+
+.newsletter input{
+    padding:15px;
+    width:300px;
+    max-width:90%;
+    border:none;
+    border-radius:50px;
+    margin-right:10px;
+}
+
+.newsletter button{
+    padding:15px 30px;
+    border:none;
+    border-radius:50px;
+    background:#fff;
+    color:var(--accent);
+    cursor:pointer;
+    font-weight:600;
+}
+
+/* CONTACT */
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:40px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+.contact-form button{
+    border:none;
+    cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.7rem;
+}
+
+.about{
+    grid-template-columns:1fr;
+}
+
+.nav-links{
+    gap:15px;
+    font-size:14px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">Pure<span>Bloom</span></div>
+
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#products">Products</a>
+            <a href="#benefits">Benefits</a>
+            <a href="#testimonials">Reviews</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Reveal Your Natural Glow</h1>
+        <p>
+            Pure Bloom combines nature and science to create clean,
+            effective skincare products that nourish, protect, and
+            rejuvenate
